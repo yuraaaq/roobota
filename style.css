@@ -1,0 +1,64 @@
+.hero-section {
+    background: linear-gradient(135deg, #14532d 0%, #166534 50%, #15803d 100%);
+    color: #ffffff;
+    padding: 50px 20px;
+}
+.hero-section h1 {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+.card, aside {
+    background: radial-gradient(circle at top left, #f0fdf4, #dcfce7);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+    padding: 15px;
+    border-radius: 10px;
+}
+button[type="submit"] {
+    background-image: linear-gradient(to right, #166534, #22c55e);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+}
+header nav a,
+button,
+.btn-top,
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+header nav a:hover {
+    color: #22c55e;
+    text-shadow: 0 0 8px rgba(34, 197, 94, 0.5);
+}
+button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(22, 101, 52, 0.35);
+}
+
+button[type="submit"]:active {
+    transform: translateY(1px);
+}
+.card:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-item img {
+    transition: transform 0.4s ease-out;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
